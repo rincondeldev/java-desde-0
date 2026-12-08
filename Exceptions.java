@@ -6,7 +6,7 @@ public class Exceptions {
         Scanner scanner = new Scanner(System.in);
         String input = "";
 
-        do{
+        do {
             try {
                 System.out.println("Ingrese un denominador");
                 input = scanner.nextLine();
